@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Django</title>
+</head>
+<body>
+
+    <h2>Python List-Update in Django</h2>
+
+    <form action="" method="POST">
+        {% csrf_token %}
+
+        <label>First Name:</label><br>
+        <input type="text" name="fname" value="{{ item.1 }}">
+        <br><br>
+
+        <label>Last Name:</label><br>
+        <input type="text" name="lname" value="{{ item.2 }}">
+        <br><br>
+
+        <label>Age:</label><br>
+        <input type="number" name="age" value="{{ item.3 }}">
+        <br><br>
+
+        <label>Gender:</label><br>
+
+        <input type="radio" name="gender" value="Male"
+        {% if item.4 == "Male" %}checked{% endif %}> Male
+
+        <input type="radio" name="gender" value="Female"
+        {% if item.4 == "Female" %}checked{% endif %}> Female
+
+        <input type="radio" name="gender" value="Other"
+        {% if item.4 == "Other" %}checked{% endif %}> Other
+        <br><br>
+
+        <label>Languages Known:</label><br>
+
+        <input type="checkbox" name="languages" value="Hindi"
+        {% if "Hindi" in item.5 %}checked{% endif %}> Hindi
+
+        <input type="checkbox" name="languages" value="English"
+        {% if "English" in item.5 %}checked{% endif %}> English
+
+        <input type="checkbox" name="languages" value="Bengali"
+        {% if "Bengali" in item.5 %}checked{% endif %}> Bengali
+
+        <input type="checkbox" name="languages" value="German"
+        {% if "German" in item.5 %}checked{% endif %}> German
+
+        <input type="checkbox" name="languages" value="French"
+        {% if "French" in item.5 %}checked{% endif %}> French
+
+        <input type="checkbox" name="languages" value="Spanish"
+        {% if "Spanish" in item.5 %}checked{% endif %}> Spanish
+
+        <br><br>
+
+        <button type="submit">
+            Save Changes
+        </button>
+
+    </form>
+
+</body>
+</html>
